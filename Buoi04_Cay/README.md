@@ -1,6 +1,6 @@
 # Buổi 04 – Cây
 
-Họ tên: Đặng Thị Nhật Linh · MSV: 12425077
+Họ tên: GIÁP THỊ NGỌC LINH · MSV: 12425058
 
 ## Bài đã làm
 

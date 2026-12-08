@@ -1,6 +1,6 @@
 # Buổi 06 – Tìm kiếm
 
-Họ tên: Đặng Thị Nhật Linh · MSV: 12425077
+Họ tên: GIÁP THỊ NGỌC LINH · MSV: 12425058
 
 ## Bài đã làm
 Chương 8 (8.9.2. Bài tập áp dụng): bài 1, 2.

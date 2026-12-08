@@ -1,5 +1,5 @@
 # Buổi 05 – Sắp xếp
-Họ tên: Đặng Thị Nhật Linh · MSV: 12425077
+Họ tên: GIÁP THỊ NGỌC LINH · MSV: 12425058
 
 ## Bài đã làm
 
